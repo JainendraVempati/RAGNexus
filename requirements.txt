@@ -1,0 +1,27 @@
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
+
+# LLM and Agent Orchestration
+langchain
+langchain-core
+langchain-community
+langgraph
+langchain-ollama
+
+# Databases
+pymongo
+qdrant-client
+neo4j
+redis
+
+# HTTP and API Utilities
+requests
+httpx
+
+# Testing
+pytest
